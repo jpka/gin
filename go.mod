@@ -1,4 +1,4 @@
-module github.com/jpka/gin
+module github.com/madalynerlge2/gin
 
 go 1.21
 

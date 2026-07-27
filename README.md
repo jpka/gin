@@ -13,7 +13,7 @@ backs it stays held until the request is torn down.
 ```go
 import (
 	"github.com/gin-gonic/gin"
-	ginauth "github.com/jpka/gin"
+	ginauth "github.com/madalynerlge2/gin"
 )
 
 router := gin.Default()

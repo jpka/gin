@@ -16,7 +16,7 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	ginauth "github.com/jpka/gin"
+	ginauth "github.com/madalynerlge2/gin"
 )
 
 func main() {
